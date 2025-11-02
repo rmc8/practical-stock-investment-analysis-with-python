@@ -1,0 +1,16 @@
+[project]
+name = "practical-stock-investment-analysis-with-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "marimo>=0.17.6",
+    "mplfinance>=0.12.10b0",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "pandas-datareader>=0.10.0",
+    "plotly>=6.3.1",
+    "ta-lib>=0.6.8",
+    "yfinance>=0.2.66",
+]
